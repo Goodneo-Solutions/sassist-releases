@@ -1,3 +1,7 @@
+# 0.1.1
+
+- iOS and macOS: the core's framework is signed with its bundle identifier `ca.superroute.SAssistCore`, so App Store Connect accepts apps that embed it (0.1.0 was refused with ITMS-90334).
+
 # 0.1.0
 
 - First release of sAssist: remote help in an app — chat, files, voice and the app's screen with the service provider's support staff, end to end encrypted.

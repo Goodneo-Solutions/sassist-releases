@@ -1,0 +1,216 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "ca.superroute.sassist",
+    "module": "sassist-android",
+    "version": "0.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.5.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "ca.superroute",
+          "module": "sapp",
+          "version": {
+            "requires": "0.2.7"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.10.01"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime"
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sassist-android-0.1.1.aar",
+          "url": "sassist-android-0.1.1.aar",
+          "size": 1816807,
+          "sha512": "12b92d3511a3e0a328ef0363ff0d65cd6a35bc2578517b8453637c7671918c45d4cc85bdd0db1277a71a78ff4ac68d025eaa82db1cf0beeb7ba43c9ca9f039df",
+          "sha256": "14003d5c38541f755ef1f5d3570575fb0a9fb53f4fecf86cad6a2251cd8a4e2f",
+          "sha1": "e6ad88ea7ff80b068d65bf78c096197011fee4af",
+          "md5": "8e652c877666a671b8e00ef872bb0509"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.17.0"
+          }
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "androidx.compose.material",
+          "module": "material-icons-core"
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.12.4"
+          }
+        },
+        {
+          "group": "ca.superroute",
+          "module": "sapp",
+          "version": {
+            "requires": "0.2.7"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2025.10.01"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          },
+          "endorseStrictVersions": true
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime"
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "sassist-android-0.1.1.aar",
+          "url": "sassist-android-0.1.1.aar",
+          "size": 1816807,
+          "sha512": "12b92d3511a3e0a328ef0363ff0d65cd6a35bc2578517b8453637c7671918c45d4cc85bdd0db1277a71a78ff4ac68d025eaa82db1cf0beeb7ba43c9ca9f039df",
+          "sha256": "14003d5c38541f755ef1f5d3570575fb0a9fb53f4fecf86cad6a2251cd8a4e2f",
+          "sha1": "e6ad88ea7ff80b068d65bf78c096197011fee4af",
+          "md5": "8e652c877666a671b8e00ef872bb0509"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "sassist-android-0.1.1-sources.jar",
+          "url": "sassist-android-0.1.1-sources.jar",
+          "size": 92788,
+          "sha512": "c74557fe95bec2db4758b4204e1191365fa4ef3e72d6ec95eafe9f473686340e972d1051dd5bf038e801699f501b07e7662dc0a1d623459fe4db06e52c897d0e",
+          "sha256": "2512194a15e29e9826e101023556c97ff748c1c0534c31860d22eeda1102e372",
+          "sha1": "6af2d8db7df3ca35a0a8171b7a64e205dd2e1c6b",
+          "md5": "582fda7d5af49b2f67b5616d9d6c4c1a"
+        }
+      ]
+    }
+  ]
+}

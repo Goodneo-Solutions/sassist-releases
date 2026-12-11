@@ -1,10 +1,10 @@
 // swift-tools-version: 5.9
 import PackageDescription
 
-// sAssist for iOS, release 0.1.0: live help in an app with the service provider's support staff - chat,
+// sAssist for iOS, release 0.1.1: live help in an app with the service provider's support staff - chat,
 // files, voice and the app's screen, end to end encrypted. Written by sAssist's release workflow; do not edit by
 // hand. Licensed under the Superroute SDK License (LICENSE). Documentation: https://open.superroute.ca/developer/sassist
-let release = "https://github.com/Goodneo-Solutions/sassist-releases/releases/download/0.1.0"
+let release = "https://github.com/Goodneo-Solutions/sassist-releases/releases/download/0.1.1"
 
 let package = Package(
     name: "SAssist",
@@ -19,7 +19,7 @@ let package = Package(
         .binaryTarget(
             name: "SAssistCore",
             url: "\(release)/SAssistCore.xcframework.zip",
-            checksum: "b0d915a11554beba1bc95bea9d43c757e9c6d2d161d19becfbdeff2f6925f8ef"
+            checksum: "ae3143102f389b49c02501db32675b89e820256323b84ca6518528f5450fed90"
         ),
         .target(
             name: "SAssist",
