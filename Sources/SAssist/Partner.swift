@@ -8,7 +8,7 @@ import SApp
 
 /// The entries of sAssist.
 public enum SAssist {
-    public static let version = "0.1.1"
+    public static let version = "0.1.2"
 
     /// sAssist on its own: creates the sApp partner client inside (the same arguments as sApp's
     /// `PartnerClient`). Sign the person in through `SAssistPartner.sapp`.

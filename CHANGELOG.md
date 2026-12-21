@@ -1,3 +1,7 @@
+# 0.1.2
+
+- Flutter, iOS and macOS: Swift Package Manager support (CocoaPods keeps working); see flutter/CHANGELOG.md. The other SDKs: no change.
+
 # 0.1.1
 
 - iOS and macOS: the core's framework is signed with its bundle identifier `ca.superroute.SAssistCore`, so App Store Connect accepts apps that embed it (0.1.0 was refused with ITMS-90334).
